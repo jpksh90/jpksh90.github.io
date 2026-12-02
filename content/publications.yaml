@@ -70,7 +70,7 @@
   venue: "34th IEEE International Symposium on Software Reliability Engineering (ISSRE'23)"
   short_venue: "ISSRE 2023"
   year: 2023
-  pdf: https://arxiv.org/pdf/2305.03916
+  pdf: https://doi-org.proxy1-bib.sdu.dk/10.1109/ISSRE59848.2023.00020
   tags: [cross-language, security-privacy]
   selected: true
 
