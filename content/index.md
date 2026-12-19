@@ -15,7 +15,7 @@ University of Southern Denmark (Odense)
 > The Maersk McKinney Moller Institute<br>
 > University of Southern Denmark, Odense
 
-I am a researcher and educator in software analysis, with a core interest in analysis of cross-language systems. Modern software systems span multiple programming languages and runtimes, yet most existing analyses reason about individual languages. My work develops static and dynamic analysis techniques that help us establish trust in the software systems that we use on a day-to-day basis.
+I am a researcher and educator in software analysis, focused on understanding and verifying cross-language systems. In an era where LLMs generate polyglot code across languages and runtimes at scale, most existing analyses remain confined to single-language silos. My work develops static and dynamic analysis techniques that bridge these boundaries, establishing trust in the software systems we rely on every day.
 
 <!-- EMAIL -->
 
