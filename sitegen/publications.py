@@ -21,6 +21,21 @@ PUBLICATION_FIELDS = {
 }
 PDF_ICON = '<i class="fa-solid fa-file-pdf" aria-hidden="true"></i>'
 SLIDES_ICON = '<i class="fa-solid fa-file-powerpoint" aria-hidden="true"></i>'
+TBA_ICON = (
+    '<span class="tba" title="To be announced">'
+    '<i class="fa-solid fa-hourglass-half" aria-hidden="true"></i>'
+    '<span class="sr-only">To be announced</span></span>'
+)
+
+
+def is_tba(value):
+    """True for a link written as `tba` (any case): not available yet."""
+    return isinstance(value, str) and value.strip().lower() in {"tba", "tbd"}
+
+
+def link_markdown(value, icon):
+    """A link icon, or the 'to be announced' glyph when the value is `tba`."""
+    return TBA_ICON if is_tba(value) else f"[{icon}]({value})"
 
 
 def load_publications(path=PUBLICATIONS_PATH):
@@ -39,9 +54,9 @@ def publication_markdown(pub, short=False):
     head = f"- **{pub['title']}**"
     links = []
     if pub.get("pdf"):
-        links.append(f"[{PDF_ICON}]({pub['pdf']})")
+        links.append(link_markdown(pub["pdf"], PDF_ICON))
     if pub.get("slides"):
-        links.append(f"[{SLIDES_ICON}]({pub['slides']})")
+        links.append(link_markdown(pub["slides"], SLIDES_ICON))
     if links:
         head += " " + " ".join(links)
     lines = [head]

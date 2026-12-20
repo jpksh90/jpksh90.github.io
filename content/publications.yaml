@@ -5,7 +5,8 @@
 # Fields (Markdown is allowed in text fields):
 #   title, authors, venue, year   required
 #   short_venue                   venue as shown on the home page (default: venue)
-#   pdf, slides                   local path (assets/...) or URL
+#   pdf, slides                   local path (assets/...), URL, or `tba` (shows a
+#                                 'to be announced' glyph instead of a link)
 #   tags                          shown on the research page
 #   note                          extra line on the research page, e.g. an award
 #   selected                      true to also list it on the home page
@@ -15,7 +16,7 @@
   venue: "49th IEEE/ACM International Conference on Software Engineering (ICSE), 2027"
   short_venue: "ICSE 2027"
   year: 2027
-  pdf: https://notavailable.net
+  pdf: tba
   tags: [cross-language, security-privacy]
   selected: true
   

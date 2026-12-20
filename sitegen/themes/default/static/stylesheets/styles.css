@@ -630,3 +630,7 @@ tbody tr:hover {
   box-shadow: 0 0 0 1px var(--color-border);
   vertical-align: 2px;
 }
+
+/* "To be announced" glyph standing in for a publication link */
+.tba { color: #888; cursor: help; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
