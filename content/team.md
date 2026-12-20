@@ -2,7 +2,7 @@
 
 <p class="motto">Curious minds. Shared effort. Software you can trust.</p>
 
-<img src="images/team.jpg" alt="Group photo of the team in a meeting room">
+<!-- <img src="images/team.jpg" alt="Group photo of the team in a meeting room"> -->
 
 <div class="team-grid">
   <div class="member-card">
